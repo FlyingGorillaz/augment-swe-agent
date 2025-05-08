@@ -12,17 +12,27 @@ A flexible business workflow automation agent that combines LLM-powered automati
 
 ## Getting Started
 
-1. Install dependencies:
+1. Install Python dependencies:
+   ```bash
+   uv pip install -r requirements.txt
+   ```
+
+2. Install frontend dependencies:
    ```bash
    npm install
    ```
 
-2. Start the development server:
+3. Start the development server:
    ```bash
    npm run dev
    ```
 
-3. Open [http://localhost:3000](http://localhost:3000) to view the dashboard
+4. In a separate terminal, start the Python agent:
+   ```bash
+   python cli.py
+   ```
+
+5. Open [http://localhost:3000](http://localhost:3000) to view the dashboard
 
 ## Project Structure
 
@@ -30,6 +40,9 @@ A flexible business workflow automation agent that combines LLM-powered automati
 - `/src/types` - TypeScript type definitions
 - `/src/components` - React components for the dashboard
 - `/src/tools` - Custom tool implementations
+- `/tools` - Python agent tools and implementations
+- `/utils` - Shared Python utilities
+- `/prompts` - LLM prompt templates and configurations
 
 ## Contributing
 
